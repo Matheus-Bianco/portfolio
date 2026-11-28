@@ -11,7 +11,12 @@ from matplotlib.patches import Polygon as MplPolygon
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-INFRA = Path(r"C:\Users\mathe\OneDrive\Desktop\Trabalhos\02. Joinville\13. Automatização de Processos\01. Infra")
+# Pasta com BairrosData.html e PopularDados.js do Painel de Obras (fica fora do site).
+# Informar o caminho na variável de ambiente INFRA_DIR antes de rodar.
+INFRA_DIR = os.environ.get("INFRA_DIR")
+if not INFRA_DIR:
+    raise SystemExit("Defina a variável de ambiente INFRA_DIR com a pasta que contém BairrosData.html e PopularDados.js")
+INFRA = Path(INFRA_DIR)
 NAVY = (30, 58, 95)
 GOLD = (196, 149, 58)
 WHITE = (255, 255, 255)

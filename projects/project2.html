@@ -4,19 +4,31 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Painel interativo com mapeamento geográfico de mais de 3.900 alunos imigrantes em 170 escolas. Python, Google Apps Script, Leaflet.js.">
-  <title>Painel de Monitoramento de Estudantes Imigrantes — Portfólio</title>
+  <title>Painel de Monitoramento de Estudantes Imigrantes | Matheus Bianco</title>
+  <link rel="canonical" href="https://matheus-bianco.github.io/portfolio/projects/project2.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Matheus Bianco">
+  <meta property="og:title" content="Painel de Monitoramento de Estudantes Imigrantes | Matheus Bianco">
+  <meta property="og:description" content="Painel interativo com mapeamento geográfico de mais de 3.900 alunos imigrantes em 170 escolas. Python, Google Apps Script, Leaflet.js.">
+  <meta property="og:url" content="https://matheus-bianco.github.io/portfolio/projects/project2.html">
+  <meta property="og:image" content="https://matheus-bianco.github.io/portfolio/assets/images/projects/project2/1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="../assets/css/styles.css">
+  <noscript><style>.reveal,.project-meta-card,.project-section{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
   <nav class="navbar navbar--solid">
     <div class="container">
-      <a href="../index.html" class="navbar__logo">Portfólio - Matheus Bianco</a>
-      <div class="navbar__links">
+      <a href="../index.html" class="navbar__logo">Matheus Bianco</a>
+      <div class="navbar__links" id="menu-principal">
         <a href="../index.html">Início</a>
         <a href="../about.html">Sobre</a>
         <a href="../skills.html">Competências</a>
@@ -24,19 +36,21 @@
         <a href="../contact.html">Contato</a>
       </div>
       <div class="navbar__social">
-        <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-        <a href="https://github.com/Matheus-Bianco" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener" aria-label="LinkedIn de Matheus Bianco"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+        <a href="https://github.com/Matheus-Bianco" target="_blank" rel="noopener" aria-label="GitHub de Matheus Bianco"><i class="fab fa-github" aria-hidden="true"></i></a>
       </div>
-      <button class="navbar__toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+      <button class="navbar__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal"><i class="fas fa-bars" aria-hidden="true"></i></button>
     </div>
   </nav>
 
+  <main id="conteudo">
+
   <div class="project-hero">
     <div class="container">
-      <a href="../projects.html" class="back-link"><i class="fas fa-arrow-left"></i> Voltar aos Projetos</a>
+      <a href="../projects.html" class="back-link"><i class="fas fa-arrow-left" aria-hidden="true"></i> Voltar aos Projetos</a>
       <div class="project-hero__number">08</div>
       <h1>Painel de Monitoramento de Estudantes Imigrantes</h1>
-      <p>Dashboard interativo geográfico e analítico para populações estudantis imigrantes</p>
+      <p>Mapa e painel analítico dos estudantes imigrantes da rede municipal de Joinville, por escola e nacionalidade, para a Secretaria de Educação e o componente de inclusão do programa do BID</p>
     </div>
   </div>
 
@@ -44,73 +58,73 @@
     <div class="container">
       <div class="project-meta-cards">
         <div class="project-meta-card">
-          <div class="project-meta-card__icon"><i class="fas fa-building"></i></div>
+          <div class="project-meta-card__icon"><i class="fas fa-building" aria-hidden="true"></i></div>
           <span class="project-meta-card__label">Instituição</span>
-          <span class="project-meta-card__value">Secretaria de Educação de Joinville/SC</span>
+          <span class="project-meta-card__value">Secretaria de Educação de Joinville / BID</span>
         </div>
         <div class="project-meta-card">
-          <div class="project-meta-card__icon"><i class="fas fa-users"></i></div>
+          <div class="project-meta-card__icon"><i class="fas fa-users" aria-hidden="true"></i></div>
           <span class="project-meta-card__label">Escala</span>
           <span class="project-meta-card__value">3.923 alunos, 170 escolas, 47 nacionalidades</span>
         </div>
         <div class="project-meta-card">
-          <div class="project-meta-card__icon"><i class="fas fa-calendar"></i></div>
+          <div class="project-meta-card__icon"><i class="fas fa-calendar" aria-hidden="true"></i></div>
           <span class="project-meta-card__label">Período</span>
-          <span class="project-meta-card__value">2025–2026</span>
+          <span class="project-meta-card__value">2025-2026</span>
         </div>
       </div>
 
       <div class="project-detail">
 
         <div class="project-section">
-          <h2><i class="fas fa-info-circle"></i> Contexto e Problema</h2>
-          <p>A rede municipal de educação de Joinville atende uma população crescente de estudantes imigrantes — 3.923 alunos de 47 nacionalidades diferentes em 2026, distribuídos em mais de 170 escolas. A administração necessitava de um instrumento analítico capaz de mapear essa população, compreender sua distribuição geográfica e escolar, acompanhar o desempenho acadêmico e subsidiar políticas de acolhimento e inclusão.</p>
+          <h2><i class="fas fa-info-circle" aria-hidden="true"></i> Contexto e Problema</h2>
+          <p>A rede municipal de educação de Joinville atende uma população crescente de estudantes imigrantes: em 2026, são 3.923 alunos de 47 nacionalidades, distribuídos em mais de 170 escolas. A administração necessitava de um instrumento analítico capaz de mapear essa população, compreender sua distribuição geográfica e escolar, acompanhar o desempenho acadêmico e subsidiar políticas de acolhimento e inclusão.</p>
           <p>Sem uma ferramenta centralizada de monitoramento, decisões sobre alocação de profissionais de apoio linguístico, programas de Português para Estrangeiros e intervenções pedagógicas específicas eram tomadas sem visibilidade completa do cenário.</p>
         </div>
 
         <div class="project-section">
-          <h2><i class="fas fa-images"></i> Imagens do Sistema</h2>
+          <h2><i class="fas fa-images" aria-hidden="true"></i> Imagens do Sistema</h2>
           <div class="project-screenshots">
             <figure class="project-screenshot project-screenshot--small">
-              <img src="../assets/images/projects/project2/1.jpg" alt="Mapa interativo Alunos Migrantes Joinville 2026">
+              <img src="../assets/images/projects/project2/1.jpg" alt="Mapa de Joinville com círculos coloridos conforme o número de alunos migrantes em cada escola, filtros à esquerda e ranking de escolas à direita" width="1912" height="907" loading="lazy" decoding="async">
               <figcaption>Mapa interativo com distribuição geográfica de alunos imigrantes por escola em Joinville, filtros e ranking de escolas por quantidade de migrantes</figcaption>
             </figure>
             <figure class="project-screenshot project-screenshot--large">
-              <img src="../assets/images/projects/project2/2.jpg" alt="Dashboard Total Alunos Migrantes 2026">
+              <img src="../assets/images/projects/project2/2.jpg" alt="Dashboard Total de alunos migrantes, com cartões de totais, barras das 15 principais nacionalidades, distribuição por sexo e escolas com mais migrantes" width="1896" height="897" loading="lazy" decoding="async">
               <figcaption>Dashboard Total com estatísticas agregadas (total de migrantes, escolas, nacionalidades), gráficos de distribuição por nacionalidade e sexo, e top escolas por número e percentual de migrantes</figcaption>
             </figure>
             <figure class="project-screenshot project-screenshot--large">
-              <img src="../assets/images/projects/project2/3.jpg" alt="Gráficos de distribuição demográfica">
+              <img src="../assets/images/projects/project2/3.jpg" alt="Gráficos de distribuição dos alunos migrantes por curso ou grupo, turno, série ou etapa e tempo na rede" width="1892" height="887" loading="lazy" decoding="async">
               <figcaption>Gráficos de distribuição por curso/grupo, turno, série/etapa (top 20) e tempo na rede</figcaption>
             </figure>
           </div>
         </div>
 
         <div class="project-section">
-          <h2><i class="fas fa-lightbulb"></i> Solução Desenvolvida</h2>
+          <h2><i class="fas fa-lightbulb" aria-hidden="true"></i> Solução Desenvolvida</h2>
           <p>Construí um sistema integrado em duas camadas combinando um pipeline de dados em Python com uma aplicação web interativa:</p>
           <ul>
-            <li><i class="fas fa-check"></i> <strong>Pipeline de dados (Python):</strong> Processamento de 6 anos de registros anuais de alunos (2021–2026), identificação de imigrantes por nacionalidade (incluindo inferência a partir da nacionalidade dos pais), deduplicação por código de pessoa e geração de 18+ arquivos CSV analíticos</li>
-            <li><i class="fas fa-check"></i> <strong>Mapeamento geográfico:</strong> Mapa interativo construído com Leaflet.js mostrando a distribuição de alunos em todas as 170 escolas com coordenadas geográficas</li>
-            <li><i class="fas fa-check"></i> <strong>Dashboard analítico:</strong> 10+ gráficos interativos cobrindo distribuição por nacionalidade, gênero, curso, turno, etapa de ensino e tempo na rede</li>
-            <li><i class="fas fa-check"></i> <strong>Acompanhamento de programas:</strong> Integração com dados do programa Innovamat de matemática (278 participantes imigrantes)</li>
-            <li><i class="fas fa-check"></i> <strong>Relatórios:</strong> Geração automatizada de relatórios PDF por escola com informações detalhadas dos alunos</li>
-            <li><i class="fas fa-check"></i> <strong>Análise histórica:</strong> Acompanhamento da evolução de matrículas de imigrantes ao longo de 6 anos (2021–2026)</li>
+            <li><i class="fas fa-check" aria-hidden="true"></i> <strong>Pipeline de dados (Python):</strong> Processamento de 6 anos de registros anuais de alunos (2021-2026), identificação de imigrantes por nacionalidade (incluindo inferência a partir da nacionalidade dos pais), deduplicação por código de pessoa e geração de mais de 18 arquivos CSV analíticos</li>
+            <li><i class="fas fa-check" aria-hidden="true"></i> <strong>Mapeamento geográfico:</strong> Mapa interativo construído com Leaflet.js mostrando a distribuição de alunos em todas as 170 escolas com coordenadas geográficas</li>
+            <li><i class="fas fa-check" aria-hidden="true"></i> <strong>Dashboard analítico:</strong> Mais de 10 gráficos interativos cobrindo distribuição por nacionalidade, gênero, curso, turno, etapa de ensino e tempo na rede</li>
+            <li><i class="fas fa-check" aria-hidden="true"></i> <strong>Acompanhamento de programas:</strong> Integração com dados do programa Innovamat de matemática (278 participantes imigrantes)</li>
+            <li><i class="fas fa-check" aria-hidden="true"></i> <strong>Relatórios:</strong> Geração automatizada de relatórios PDF por escola com informações detalhadas dos alunos</li>
+            <li><i class="fas fa-check" aria-hidden="true"></i> <strong>Análise histórica:</strong> Acompanhamento da evolução de matrículas de imigrantes ao longo de 6 anos (2021-2026)</li>
           </ul>
         </div>
 
         <div class="project-section">
-          <h2><i class="fas fa-database"></i> Bases de Dados Utilizadas</h2>
+          <h2><i class="fas fa-database" aria-hidden="true"></i> Bases de Dados Utilizadas</h2>
           <ul>
-            <li><i class="fas fa-table"></i> Registros anuais de alunos 2021–2026 (65–70 campos por registro, ~14–22 MB/ano)</li>
-            <li><i class="fas fa-table"></i> Coordenadas geográficas de todas as 170 escolas</li>
-            <li><i class="fas fa-table"></i> Dados de avaliações somativas (2024, 2025)</li>
-            <li><i class="fas fa-table"></i> Dados de participação no programa Innovamat</li>
+            <li><i class="fas fa-table" aria-hidden="true"></i> Registros anuais de alunos 2021-2026 (65 a 70 campos por registro, cerca de 14 a 22 MB por ano)</li>
+            <li><i class="fas fa-table" aria-hidden="true"></i> Coordenadas geográficas de todas as 170 escolas</li>
+            <li><i class="fas fa-table" aria-hidden="true"></i> Dados de avaliações somativas (2024, 2025)</li>
+            <li><i class="fas fa-table" aria-hidden="true"></i> Dados de participação no programa Innovamat</li>
           </ul>
         </div>
 
         <div class="project-section">
-          <h2><i class="fas fa-cogs"></i> Tecnologias Utilizadas</h2>
+          <h2><i class="fas fa-cogs" aria-hidden="true"></i> Tecnologias Utilizadas</h2>
           <div class="tech-stack">
             <span class="tag">Python</span>
             <span class="tag">Pandas</span>
@@ -124,9 +138,9 @@
         </div>
 
         <div class="project-section">
-          <h2><i class="fas fa-chart-bar"></i> Resultados e Impacto</h2>
+          <h2><i class="fas fa-chart-bar" aria-hidden="true"></i> Resultados e Impacto</h2>
           <div class="impact-box">
-            <p>O painel tornou-se uma ferramenta central para a formulação de políticas de acolhimento e inclusão de estudantes imigrantes. Revelou padrões importantes — como a predominância de venezuelanos (2.965 alunos) e haitianos (259) — e possibilitou o monitoramento da evolução de matrículas ao longo de seis anos. Os dados subsidiaram diretamente decisões sobre alocação de profissionais de apoio linguístico, direcionamento do programa de Português para Estrangeiros e planejamento de ações pedagógicas específicas. Dado relevante: 3.239 estudantes hispanófonos identificados, viabilizando programas direcionados de apoio linguístico.</p>
+            <p>O painel passou a apoiar a Secretaria na formulação das políticas de acolhimento e inclusão de estudantes imigrantes. Mostrou, por exemplo, a predominância de venezuelanos (2.965 alunos) e haitianos (259) e permitiu acompanhar a evolução das matrículas ao longo de seis anos (2021-2026). Os dados orientaram a alocação de profissionais de apoio linguístico, o programa de Português para Estrangeiros e o planejamento de ações pedagógicas específicas. Foram identificados 3.239 estudantes hispanófonos, público dos programas de apoio linguístico.</p>
           </div>
         </div>
 
@@ -134,13 +148,15 @@
     </div>
   </section>
 
+  </main>
+
   <footer class="footer">
     <div class="container">
       <div class="footer__content">
-        <p class="footer__copy">&copy; 2026 Portfólio — Ciência de Dados & Políticas Públicas.</p>
+        <p class="footer__copy">&copy; <span class="js-ano">2026</span> Matheus Bianco. Dados e sistemas para a gestão pública.</p>
         <div class="footer__social">
-          <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-          <a href="https://github.com/Matheus-Bianco" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener" aria-label="LinkedIn de Matheus Bianco"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+          <a href="https://github.com/Matheus-Bianco" target="_blank" rel="noopener" aria-label="GitHub de Matheus Bianco"><i class="fab fa-github" aria-hidden="true"></i></a>
         </div>
       </div>
     </div>

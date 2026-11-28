@@ -3,21 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Consultor em dados, sistemas e análises de políticas públicas. Foco em inovação no setor público, análises de políticas educacionais e desenvolvimento de soluções tecnológicas para gestão.">
-  <title>Sobre — Portfólio</title>
+  <meta name="description" content="Matheus Bianco: consultor de dados e sistemas para a educação pública, com UNESCO, BID e FGV. Formação em Relações Internacionais (UFRGS) e Data Science (USP/ESALQ).">
+  <title>Sobre | Matheus Bianco</title>
+  <link rel="canonical" href="https://matheus-bianco.github.io/portfolio/about.html">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Matheus Bianco">
+  <meta property="og:title" content="Sobre | Matheus Bianco">
+  <meta property="og:description" content="Consultor de dados e sistemas para a educação pública, com UNESCO, BID e FGV. Formação em Relações Internacionais (UFRGS) e Data Science (USP/ESALQ).">
+  <meta property="og:url" content="https://matheus-bianco.github.io/portfolio/about.html">
+  <meta property="og:image" content="https://matheus-bianco.github.io/portfolio/assets/images/projects/project10/1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1e3a5f">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <noscript><style>.reveal,.project-meta-card,.project-section{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
   <!-- Navegação -->
   <nav class="navbar navbar--solid">
     <div class="container">
-      <a href="index.html" class="navbar__logo">Portfólio - Matheus Bianco</a>
-      <div class="navbar__links">
+      <a href="index.html" class="navbar__logo">Matheus Bianco</a>
+      <div class="navbar__links" id="menu-principal">
         <a href="index.html">Início</a>
         <a href="about.html" class="active">Sobre</a>
         <a href="skills.html">Competências</a>
@@ -25,18 +38,20 @@
         <a href="contact.html">Contato</a>
       </div>
       <div class="navbar__social">
-        <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-        <a href="https://github.com/Matheus-Bianco" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener" aria-label="LinkedIn de Matheus Bianco"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+        <a href="https://github.com/Matheus-Bianco" target="_blank" rel="noopener" aria-label="GitHub de Matheus Bianco"><i class="fab fa-github" aria-hidden="true"></i></a>
       </div>
-      <button class="navbar__toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+      <button class="navbar__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal"><i class="fas fa-bars" aria-hidden="true"></i></button>
     </div>
   </nav>
+
+  <main id="conteudo">
 
   <!-- Cabeçalho -->
   <div class="page-header">
     <div class="container">
       <h1>Sobre Mim</h1>
-      <p>Foco em inovação no setor público, análises de políticas educacionais e desenvolvimento de soluções tecnológicas para gestão.</p>
+      <p>Consultor de dados e sistemas para secretarias de educação e organismos internacionais.</p>
     </div>
   </div>
 
@@ -47,58 +62,71 @@
 
         <div>
           <div class="about__photo reveal">
-            <!-- Foto: coloque sua imagem em assets/images/profile.jpeg -->
-            <img src="assets/images/profile.jpeg" alt="Matheus Bianco" onerror="this.parentElement.classList.add('no-photo')">
-            <span class="about__photo-placeholder"><i class="fas fa-user"></i>Foto</span>
+            <img src="assets/images/profile.jpeg" alt="Foto de Matheus Bianco" onerror="this.parentElement.classList.add('no-photo')">
+            <span class="about__photo-placeholder"><i class="fas fa-user" aria-hidden="true"></i>Foto</span>
           </div>
           <div class="about__buttons">
-            <a href="assets/files/cv.pdf" class="btn btn--primary" download><i class="fas fa-download"></i> Baixar CV</a>
-            <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener" class="btn btn--outline-dark"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="assets/files/cv.pdf" class="btn btn--primary" download="CV-Matheus-Bianco.pdf"><i class="fas fa-download" aria-hidden="true"></i> Baixar CV (PDF)</a>
+            <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener" class="btn btn--outline-dark"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
           </div>
         </div>
 
         <div class="about__text">
-          <h3>Formação</h3>
-          <p>Graduado em Relações Internacionais e mestre em Estudos Estratégicos Internacionais, ambos pela Universidade Federal do Rio Grande do Sul (UFRGS). Especialização em Data Science and Analytics pela USP/ESALQ. O TCC da especialização, análise territorial do consumo de medicamentos em São Luís/MA, com dados administrativos, IBGE e mapas, teve o resumo executivo publicado na Revista E&S (ISSN 2675-6528).</p>
+          <h2>Resumo</h2>
+          <p>Trabalho com dado administrativo de governo desde 2022. O problema que resolvo é este: secretaria e organismo internacional precisam decidir com base grande, layout que muda de ano para ano e pouco orçamento de software. Monto o pipeline, defino a regra do indicador e entrego o recorte agregado em painel que o gestor abre sem analista do lado.</p>
 
-          <h3>Atuação Atual</h3>
-          <p>Consultor individual da UNESCO junto à Secretaria da Educação do Rio Grande do Sul (contrato ED00585/2026). A finalidade é desenvolver painéis analíticos e gerenciais para monitorar, avaliar e tornar transparentes programas, políticas e indicadores educacionais da SEDUC-RS. Como atividades executadas, destacam-se, por exemplo, o Painel de Indicadores Educacionais, que publica em formato aberto o acesso, a permanência, o fluxo, o rendimento e as desigualdades da rede (497 municípios, cerca de 2.294 escolas e 654 mil matrículas), e o Painel de Governança da Educação, que acompanha, para o Governador e a cúpula da Secretaria, a frequência, as aulas dadas, as notas e a execução do Agiliza no mês. O contrato situa a mesma consultoria também em Todo Jovem na Escola, metas institucionais, proteção à trajetória (PROCERGS), clima escolar e Pé de Meia RS, ainda em elaboração.</p>
+          <h2>Atuação Atual</h2>
+          <p>Consultor individual da UNESCO junto à Secretaria da Educação do Rio Grande do Sul (contrato ED00585/2026). A finalidade é desenvolver painéis analíticos e gerenciais para monitorar, avaliar e tornar transparentes programas, políticas e indicadores educacionais da SEDUC-RS. Como atividades executadas, destacam-se, por exemplo, o <a href="https://indicadores.educacao.rs.gov.br/" target="_blank" rel="noopener">Painel de Indicadores Educacionais</a>, que publica em formato aberto o acesso, a permanência, o fluxo, o rendimento e as desigualdades da rede (497 municípios, cerca de 2.294 escolas e 654 mil matrículas), e o Painel de Governança da Educação, que acompanha, para o Governador e a cúpula da Secretaria, a frequência, as aulas dadas, as notas e a execução do Agiliza no mês. No mesmo contrato, o Todo Jovem na Escola está em implantação, e os painéis de proteção à trajetória (com a PROCERGS), clima escolar e Pé de Meia RS estão em elaboração.</p>
           <p>Consultor da Unidade de Migração (SCL/MIG) do Inter-American Development Bank (BID), apoiando a preparação e implementação do componente de inclusão educacional de migrantes na operação "Educação que Transforma" (Joinville/SC). Conduzo diagnósticos técnicos, análises quantitativas e qualitativas e formulação de recomendações baseadas em evidências para fortalecimento institucional e desenho de políticas educacionais inclusivas.</p>
-          <p>Consultor de Apoio Estratégico da Secretaria Municipal de Educação de Joinville. Além do PEI e do <a href="https://matheus-bianco.github.io/painel-indicadores-joinville/" target="_blank" rel="noopener">Painel de Dados Abertos</a> (IBGE/INEP), desenvolvi o Painel de Obras da infraestrutura escolar (mapa Leaflet, bairros oficiais e pins de obras, licitações e terrenos), o apoio à gestão do contrato BID / Plano de Expansão, o painel da Força Tarefa para a Prefeita e o monitoramento das solicitações de auxiliares pedagógicos.</p>
-          <p>Consultor de Dados e Sistemas na Fundação Getulio Vargas (FGV), em apoio à Secretaria de Estado da Educação de Sergipe (SEED), na estruturação de diagnósticos, sistemas de monitoramento e análises aplicadas à aprendizagem e ao fluxo escolar.</p>
+          <p>Consultor de Apoio Estratégico da Secretaria Municipal de Educação de Joinville. Além do PEI e do <a href="https://matheus-bianco.github.io/painel-indicadores-joinville/" target="_blank" rel="noopener">Painel de Dados Abertos</a> (IBGE/INEP), desenvolvi o Painel de Obras da infraestrutura escolar (mapa Leaflet, bairros oficiais e pins de obras, licitações e terrenos), o apoio à gestão do contrato BID / Plano de Expansão, o painel da Força-Tarefa para a Prefeita e o monitoramento das solicitações de auxiliares pedagógicos. Os principais sistemas têm responsável indicado na equipe da Secretaria e um guia de como manter o dado atualizado.</p>
+          <p>Consultor de Dados e Sistemas na Fundação Getulio Vargas (FGV), em apoio à Secretaria de Estado da Educação de Sergipe (SEED), na estruturação de diagnósticos, sistemas de monitoramento e análises aplicadas à aprendizagem e ao fluxo escolar. Como atividades executadas, destacam-se, por exemplo, o Painel Educacional com login por perfil (secretaria, DRE e escola) e o índice de prioridade de escolas, que cruza desempenho e equidade para substituir a escolha manual de visita.</p>
 
-          <h3>Experiência Anterior</h3>
-          <p>Na Prefeitura de São Luís/MA (set/2023–ago/2025), fui Superintendente de Inovação e Cidades Inteligentes e, antes, Coordenador do Escritório de Inteligência de Dados. Liderei inovação pública, transformação digital e cooperação internacional, estruturando produtos de dados, modelos de governança da informação e instrumentos de planejamento, monitoramento e avaliação de políticas públicas.</p>
+          <h2>Experiência Anterior</h2>
+          <p>Na Prefeitura de São Luís/MA (set/2023 a ago/2025), fui Coordenador do Escritório de Inteligência de Dados e, em seguida, Superintendente de Inovação e Cidades Inteligentes. Como atividades executadas, destacam-se, por exemplo, a concepção do Escritório de Inteligência de Dados e seus primeiros produtos (o painel de 128 indicadores de cidades inteligentes e 80 de sustentabilidade, as regras de governança da informação e o termo de referência para a contratação de dados e tecnologia) e a condução, pela Secretaria, da cooperação Sul-Sul com Santiago, pela Agência Brasileira de Cooperação (ABC).</p>
+          <p>No Governo de Mato Grosso do Sul (2022 a 2023), como Trainee de Gestão Pública do Vetor Brasil (hoje Motriz), trabalhei com os indicadores do Plano de Governo, os painéis para secretários e Governador e o diagnóstico sobre migrantes no estado, em articulação com a Organização Internacional para as Migrações (OIM).</p>
 
-          <h3>Escopo de Atuação</h3>
+          <h2>Formação</h2>
+          <p>Graduado em Relações Internacionais e mestre em Estudos Estratégicos Internacionais, ambos pela Universidade Federal do Rio Grande do Sul (UFRGS). Especialização em Data Science and Analytics pela USP/ESALQ. O TCC da especialização, análise territorial do consumo de medicamentos em São Luís/MA, com dados administrativos, IBGE e mapas, teve o resumo executivo publicado na Revista E&amp;S (ISSN 2675-6528).</p>
+
+          <h2>Escopo de Atuação</h2>
           <p>A experiência é municipal (São Luís/MA, Joinville/SC) e estadual (Rio Grande do Sul, Sergipe, Mato Grosso do Sul), além da cooperação com organismos internacionais e de fomento: UNESCO, Banco Interamericano de Desenvolvimento (BID), Agência Brasileira de Cooperação (ABC), Agência Francesa de Desenvolvimento (AFD) e Banco de Desenvolvimento da América Latina (CAF).</p>
           <p>No conjunto das frentes atuais, o escopo de análise cobre cerca de 2.660 escolas e 820 mil matrículas. Trabalho com fontes oficiais (INEP, IBGE e registros administrativos), arquitetura territorial de indicadores e governança da informação para gestores, pesquisadores e parceiros.</p>
-          <p>Entendo dados como infraestrutura estratégica, e desenvolvo as soluções tecnológicas que tornam essa infraestrutura usável na gestão: painéis, sistemas de monitoramento e pipelines a partir de fontes oficiais.</p>
+          <p>Parte do trabalho é na fronteira com fornecedores e com a contratação pública. Em Sergipe, os resultados das avaliações chegam de plataformas contratadas pela Secretaria e são convertidos para o código INEP antes de entrar no painel. No Rio Grande do Sul, tratei com a área de tecnologia do Estado o domínio oficial do painel público, a máquina que roda a atualização, as liberações de rede e a conta de serviço de leitura do Data Warehouse. Em Joinville, o painel da Força-Tarefa acompanha 36 processos licitatórios e de aquisição, seis deles do programa BID.</p>
         </div>
       </div>
 
       <!-- Perguntas e Respostas -->
       <div class="about__qa">
         <div class="about__qa-item reveal">
-          <h4><i class="fas fa-lightbulb"></i> O que te motiva na Ciência de Dados?</h4>
-          <p>A capacidade de transformar dados administrativos brutos em informações acionáveis que impactam diretamente a vida de milhares de estudantes. Quando um dashboard que construí ajuda um secretário de educação a identificar alunos em risco a tempo de intervir, isso é ciência de dados no seu sentido mais significativo. Sou movido pela interseção entre rigor técnico e impacto social, pela construção de sistemas que tornem a educação pública mais equitativa e eficaz.</p>
+          <h3><i class="fas fa-diagram-project" aria-hidden="true"></i> Como você decide a arquitetura de um painel?</h3>
+          <p>Começo pelo que a rede já tem. Se a secretaria tem banco acessível, a extração sai dele (PostgreSQL em Sergipe, Db2 no Rio Grande do Sul). Se não tem warehouse que o painel alcance, a base operacional é uma planilha com carga por script. Power BI ou Looker Studio entram quando o contratante já trabalha neles. Quando o produto é um sistema, uso Django ou Cloudflare Workers com banco D1.</p>
         </div>
         <div class="about__qa-item reveal">
-          <h4><i class="fas fa-route"></i> Como você entrou na área de Ciência de Dados?</h4>
-          <p>Meu caminho começou na análise de políticas públicas, onde rapidamente percebi que a maior barreira para uma governança eficaz não era a falta de boas intenções, mas sim a falta de uma boa infraestrutura de dados. Comecei a construir pequenas ferramentas analíticas para preencher essas lacunas, primeiro em planilhas, depois em Python, depois como aplicações web completas. Cada projeto me levou a desafios maiores: integrar bases de dados estaduais, construir sistemas de monitoramento em tempo real, projetar frameworks de indicadores usados em redes inteiras de ensino.</p>
+          <h3><i class="fas fa-user-shield" aria-hidden="true"></i> Como você trata dado de estudante?</h3>
+          <p>O padrão é o dado nominal ficar na rede de origem e o painel receber o agregado, sob a LGPD. Em Joinville, as bases enviadas ao avaliador externo de um piloto saíram sem nome nem documento, com um código único de cruzamento entre os arquivos. Não cruzo identificador anonimizado com cadastro real e mantenho as credenciais de cada contrato separadas.</p>
+        </div>
+        <div class="about__qa-item reveal">
+          <h3><i class="fas fa-book-open" aria-hidden="true"></i> O que fica depois que o contrato acaba?</h3>
+          <p>O tratamento reproduzível, a regra de cada indicador escrita e a documentação para a equipe da secretaria manter. No Rio Grande do Sul, a atualização do painel de governança roda em rotina automática na infraestrutura da Secretaria. Em Joinville, os principais sistemas têm responsável indicado na equipe e guia de atualização.</p>
+        </div>
+        <div class="about__qa-item reveal">
+          <h3><i class="fas fa-robot" aria-hidden="true"></i> Como você usa inteligência artificial no setor público?</h3>
+          <p>Como inovação na rotina, não como vitrine. Em Sergipe, agentes e automações apoiam a construção de itens a partir da Matriz de Referência e os fluxos das avaliações. Em Joinville, a IA entra nos fluxos da Secretaria para organizar informação e devolver análise mais rápido. O critério é o mesmo dos painéis: o gestor precisa usar no dia a dia.</p>
         </div>
       </div>
     </div>
   </section>
 
+  </main>
+
   <!-- Rodapé -->
   <footer class="footer">
     <div class="container">
       <div class="footer__content">
-        <p class="footer__copy">&copy; 2026 Portfólio – Ciência de Dados & Políticas Públicas</p>
+        <p class="footer__copy">&copy; <span class="js-ano">2026</span> Matheus Bianco. Dados e sistemas para a gestão pública.</p>
         <div class="footer__social">
-          <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-          <a href="https://github.com/Matheus-Bianco" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener" aria-label="LinkedIn de Matheus Bianco"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+          <a href="https://github.com/Matheus-Bianco" target="_blank" rel="noopener" aria-label="GitHub de Matheus Bianco"><i class="fab fa-github" aria-hidden="true"></i></a>
         </div>
       </div>
     </div>

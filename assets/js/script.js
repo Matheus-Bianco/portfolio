@@ -35,7 +35,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (toggle && links) {
     toggle.addEventListener('click', () => {
-      links.classList.toggle('open');
+      const aberto = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+      toggle.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
       const icon = toggle.querySelector('i');
       if (icon) {
         icon.classList.toggle('fa-bars');
@@ -43,9 +45,18 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && links.classList.contains('open')) {
+        toggle.click();
+        toggle.focus();
+      }
+    });
+
     links.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
         links.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Abrir menu');
         const icon = toggle.querySelector('i');
         if (icon) {
           icon.classList.remove('fa-xmark');
@@ -54,6 +65,11 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
+
+  /* --- Ano corrente no rodapé --- */
+  document.querySelectorAll('.js-ano').forEach(el => {
+    el.textContent = new Date().getFullYear();
+  });
 
   /* --- Active nav link baseado na página atual --- */
   const path = window.location.pathname || window.location.href;
@@ -87,7 +103,9 @@ document.addEventListener('DOMContentLoaded', () => {
   /* --- Reveal animation ao rolar (Intersection Observer) --- */
   const revealElements = document.querySelectorAll('.reveal, .project-meta-card, .project-section');
 
-  if (revealElements.length > 0) {
+  const menosMovimento = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (revealElements.length > 0 && !menosMovimento) {
     const revealObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {

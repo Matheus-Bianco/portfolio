@@ -8,7 +8,7 @@
   --primary: #1e3a5f;
   --primary-dark: #152d47;
   --secondary: #c4953a;
-  --secondary-dark: #9a7630;
+  --secondary-dark: #86651f;
   --accent: #f6f7f8;
   --text: #2d3748;
   --text-light: #5a6578;
@@ -370,11 +370,12 @@ ul {
 
 .btn--primary {
   background: var(--secondary);
-  color: var(--white);
+  color: var(--primary-dark);
 }
 
 .btn--primary:hover {
   background: var(--secondary-dark);
+  color: var(--white);
 }
 
 .btn--primary:active {
@@ -1155,7 +1156,9 @@ ul {
   margin-top: 0;
 }
 
+.about__text h2,
 .about__text h3 {
+  font-size: 1.5rem;
   margin-bottom: 16px;
   padding-bottom: 8px;
   border-bottom: 2px solid var(--accent);
@@ -1194,7 +1197,9 @@ ul {
   transform: translateY(-4px);
 }
 
+.about__qa-item h3,
 .about__qa-item h4 {
+  font-size: 1.15rem;
   color: var(--text);
   margin-bottom: 12px;
   display: flex;
@@ -1202,6 +1207,7 @@ ul {
   gap: 10px;
 }
 
+.about__qa-item h3 i,
 .about__qa-item h4 i {
   color: var(--secondary);
   font-size: 1.2rem;
@@ -1226,6 +1232,8 @@ ul {
   gap: 48px;
 }
 
+.contact-info h2,
+.contact-form-wrapper h2,
 .contact-info h3,
 .contact-form-wrapper h3 {
   margin-bottom: 28px;
@@ -1262,6 +1270,7 @@ ul {
   transform: scale(1.05);
 }
 
+.contact-info__text h3,
 .contact-info__text h4 {
   font-size: 0.95rem;
   margin-bottom: 4px;
@@ -1560,5 +1569,127 @@ ul {
 
   a[href]::after {
     content: none !important;
+  }
+}
+
+/* --- Acessibilidade, impressão e ajustes de novembro de 2026 --- */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+  z-index: 2000;
+  background: var(--white);
+  color: var(--primary);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-hover);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 2px;
+}
+
+.h3 { font-size: 1.5rem; }
+.h4 { font-size: 1.15rem; }
+
+/* Faixa de números com três blocos */
+.stats-grid--three {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.stat-breakdown a {
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.stat-breakdown a:hover {
+  color: var(--secondary);
+}
+
+/* Grade "Como trabalho" com quatro cards */
+.skills-grid--four {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* Contato direto (substitui o formulário) */
+.contact-direct__text {
+  color: var(--text-light);
+  margin-bottom: 24px;
+}
+
+.contact-direct__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+@media (max-width: 1100px) {
+  .skills-grid--four {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .stats-grid--three {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-grid--four {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .project-meta-card,
+  .project-section {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  .reveal,
+  .project-meta-card,
+  .project-section {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .skip-link {
+    display: none !important;
   }
 }

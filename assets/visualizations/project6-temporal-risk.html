@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Monitoramento Temporal de Risco de Reprovação — SEDUC Sergipe</title>
+  <title>Monitoramento Temporal de Risco de Reprovação | SEED Sergipe</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
@@ -324,9 +324,9 @@
     <div class="container">
       <div class="header__top">
         <span class="header__badge">SEDUC Sergipe / FGV DGPE</span>
-        <span class="header__period">28/11/2025 — 06/01/2026</span>
+        <span class="header__period">28/11/2025 a 06/01/2026</span>
       </div>
-      <h1>Monitoramento Temporal — Alunos em Risco de Reprovação</h1>
+      <h1>Monitoramento Temporal de Alunos em Risco de Reprovação</h1>
       <p>Acompanhamento longitudinal da evolução do risco de reprovação na rede estadual de Sergipe, consolidando relatórios diários em séries temporais analíticas.</p>
     </div>
   </div>
@@ -363,7 +363,7 @@
       <div class="chart-card">
         <div class="chart-card__header">
           <div>
-            <div class="chart-card__title">Evolução Temporal — Alunos em Risco de Reprovação</div>
+            <div class="chart-card__title">Evolução Temporal de Alunos em Risco de Reprovação</div>
             <div class="chart-card__subtitle">Total de alunos únicos com risco_reprovacao = "Sim" por data de corte</div>
           </div>
         </div>
@@ -459,12 +459,12 @@
 
   <!-- Footer -->
   <div class="dash-footer">
-    Dados: SEDUC Sergipe — Relatórios de Risco de Reprovação (Nov/2025 – Jan/2026) &nbsp;|&nbsp; Processamento: Python (Pandas) &nbsp;|&nbsp; Visualização: Chart.js
+    Dados: SEDUC Sergipe, Relatórios de Risco de Reprovação (Nov/2025 a Jan/2026) &nbsp;|&nbsp; Processamento: Python (Pandas) &nbsp;|&nbsp; Visualização: Chart.js
   </div>
 
   <script>
     /* =============================================
-       DATA — from resumo_temporal.xlsx
+       DATA: from resumo_temporal.xlsx
        ============================================= */
     const data = [
       { date: '28/11', full: '28/11/2025', alunos: 21414, escolas: 199, turmas: 1875 },
@@ -501,7 +501,7 @@
     const gridBorder = 'rgba(0,0,0,0.08)';
 
     /* =============================================
-       CHART 1 — Evolução temporal (área)
+       CHART 1: Evolução temporal (área)
        ============================================= */
     new Chart(document.getElementById('chartTemporal'), {
       type: 'line',
@@ -551,7 +551,7 @@
     });
 
     /* =============================================
-       CHART 2 — Escolas afetadas
+       CHART 2: Escolas afetadas
        ============================================= */
     new Chart(document.getElementById('chartEscolas'), {
       type: 'bar',
@@ -583,7 +583,7 @@
     });
 
     /* =============================================
-       CHART 3 — Turmas impactadas
+       CHART 3: Turmas impactadas
        ============================================= */
     new Chart(document.getElementById('chartTurmas'), {
       type: 'bar',
@@ -615,7 +615,7 @@
     });
 
     /* =============================================
-       CHART 4 — Variação percentual (barras horizontais)
+       CHART 4: Variação percentual (barras horizontais)
        ============================================= */
     const varLabels = labels.slice(1);
     const varData = variacao.slice(1);
@@ -659,7 +659,7 @@
     });
 
     /* =============================================
-       CHART 5 — Média por escola
+       CHART 5: Média por escola
        ============================================= */
     new Chart(document.getElementById('chartMedia'), {
       type: 'line',
@@ -705,11 +705,11 @@
     });
 
     /* =============================================
-       TABLE — Resumo consolidado
+       TABLE: Resumo consolidado
        ============================================= */
     const tbody = document.getElementById('tableBody');
     data.forEach((d, i) => {
-      const pct = i === 0 ? '—' :
+      const pct = i === 0 ? '-' :
         `${variacao[i] > 0 ? '+' : ''}${variacao[i]}%`;
       const pctClass = i === 0 ? '' :
         variacao[i] < 0 ? 'color: #38a169' : 'color: #e53e3e';

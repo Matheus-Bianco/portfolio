@@ -3,21 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Soluções tecnológicas para gestão pública: painéis territoriais, sistemas de monitoramento e infraestrutura de dados a partir de fontes oficiais.">
-  <title>Projetos — Portfólio</title>
+  <meta name="description" content="Projetos de Matheus Bianco para a gestão pública: painéis territoriais, sistemas de monitoramento e infraestrutura de dados a partir de fontes oficiais.">
+  <title>Projetos | Matheus Bianco</title>
+  <link rel="canonical" href="https://matheus-bianco.github.io/portfolio/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Matheus Bianco">
+  <meta property="og:title" content="Projetos | Matheus Bianco">
+  <meta property="og:description" content="Projetos de Matheus Bianco para a gestão pública: painéis territoriais, sistemas de monitoramento e infraestrutura de dados a partir de fontes oficiais.">
+  <meta property="og:url" content="https://matheus-bianco.github.io/portfolio/projects.html">
+  <meta property="og:image" content="https://matheus-bianco.github.io/portfolio/assets/images/projects/project10/1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1e3a5f">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <noscript><style>.reveal,.project-meta-card,.project-section{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
   <!-- Navegação -->
   <nav class="navbar navbar--solid">
     <div class="container">
-      <a href="index.html" class="navbar__logo">Portfólio - Matheus Bianco</a>
-      <div class="navbar__links">
+      <a href="index.html" class="navbar__logo">Matheus Bianco</a>
+      <div class="navbar__links" id="menu-principal">
         <a href="index.html">Início</a>
         <a href="about.html">Sobre</a>
         <a href="skills.html">Competências</a>
@@ -25,38 +38,41 @@
         <a href="contact.html">Contato</a>
       </div>
       <div class="navbar__social">
-        <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-        <a href="https://github.com/Matheus-Bianco" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener" aria-label="LinkedIn de Matheus Bianco"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+        <a href="https://github.com/Matheus-Bianco" target="_blank" rel="noopener" aria-label="GitHub de Matheus Bianco"><i class="fab fa-github" aria-hidden="true"></i></a>
       </div>
-      <button class="navbar__toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+      <button class="navbar__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal"><i class="fas fa-bars" aria-hidden="true"></i></button>
     </div>
   </nav>
+
+  <main id="conteudo">
 
   <!-- Cabeçalho -->
   <div class="page-header">
     <div class="container">
       <h1>Projetos</h1>
-      <p>Soluções tecnológicas para a gestão: painéis, sistemas de monitoramento e infraestrutura de dados a partir de fontes oficiais</p>
+      <p>Soluções tecnológicas para a gestão: painéis, sistemas de monitoramento, infraestrutura de dados e inteligência artificial aplicada à rotina das secretarias</p>
     </div>
   </div>
 
   <!-- Grid de Projetos -->
   <section class="section">
     <div class="container">
+      <h2 class="sr-only">Lista de projetos</h2>
       <div class="projects-grid">
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project10/1.jpg" alt="Painel SEDUC-RS">
+            <img src="assets/images/projects/project10/1.jpg" alt="Tela inicial do Painel de Indicadores Educacionais da SEDUC-RS">
             <div class="project-card__image-overlay">
-              <div class="project-number">01</div>
-              <i class="fas fa-map-marked-alt"></i>
+              <span class="project-number">01</span>
+              <i class="fas fa-map-marked-alt" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
             <p class="project-card__meta">UNESCO / SEDUC-RS · 2026</p>
-            <h3>Painel de Indicadores Educacionais — SEDUC-RS</h3>
-            <p>Painel aberto de acesso, permanência, fluxo, rendimento e desigualdades da rede estadual — microdados do INEP em mapas e gráficos.</p>
+            <h3>Painel de Indicadores Educacionais da SEDUC-RS</h3>
+            <p>Painel aberto de acesso, permanência, fluxo, rendimento e desigualdades da rede estadual, com microdados do INEP em mapas e gráficos.</p>
             <div class="project-card__tags">
               <span class="tag">Python</span>
               <span class="tag">INEP / Censo</span>
@@ -64,7 +80,7 @@
               <span class="tag">Chart.js</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project10.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project10.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
@@ -73,13 +89,13 @@
           <div class="project-card__image">
             <img src="assets/images/projects/project17/2.jpg" alt="Painel de Governança SEDUC-RS">
             <div class="project-card__image-overlay">
-              <div class="project-number">02</div>
-              <i class="fas fa-landmark"></i>
+              <span class="project-number">02</span>
+              <i class="fas fa-landmark" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
             <p class="project-card__meta">UNESCO / SEDUC-RS · 2026</p>
-            <h3>Painel de Governança da Educação — SEDUC-RS</h3>
+            <h3>Painel de Governança da Educação da SEDUC-RS</h3>
             <p>Painel mensal para o Governador: frequência, aulas dadas, notas e execução do Agiliza.</p>
             <div class="project-card__tags">
               <span class="tag">Chart.js</span>
@@ -88,7 +104,7 @@
               <span class="tag">Governança</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project17.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project17.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
@@ -97,13 +113,13 @@
           <div class="project-card__image">
             <img src="assets/images/projects/project8/1.png" alt="Painel IDEB Sergipe">
             <div class="project-card__image-overlay">
-              <div class="project-number">03</div>
-              <i class="fas fa-chart-area"></i>
+              <span class="project-number">03</span>
+              <i class="fas fa-chart-area" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
             <p class="project-card__meta">SEED Sergipe / FGV</p>
-            <h3>Painel de Indicadores Educacionais — IDEB & Censo</h3>
+            <h3>Painel de Indicadores Educacionais, IDEB e Censo</h3>
             <p>Comparações de IDEB, SAEB e aprovação de Sergipe frente às demais unidades da federação e ao Brasil.</p>
             <div class="project-card__tags">
               <span class="tag">Python</span>
@@ -112,22 +128,22 @@
               <span class="tag">Pipeline de Dados</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project8.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project8.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project12/1.png" alt="Mapa de fármacos em São Luís">
+            <img src="assets/images/projects/project12/1.png" alt="Mapa de fármacos em São Luís" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">04</div>
-              <i class="fas fa-map"></i>
+              <span class="project-number">04</span>
+              <i class="fas fa-map" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
             <p class="project-card__meta">USP/ESALQ · São Luís/MA</p>
-            <h3>Gestão de fármacos em São Luís — ciência de dados e território</h3>
+            <h3>Gestão de fármacos em São Luís: ciência de dados e território</h3>
             <p>TCC com mapa Folium, Censo IBGE e 23 mil registros administrativos da rede municipal.</p>
             <div class="project-card__tags">
               <span class="tag">Python</span>
@@ -136,17 +152,17 @@
               <span class="tag">Streamlit</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project12.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project12.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project13/1.jpg" alt="Mapa de obras escolares de Joinville">
+            <img src="assets/images/projects/project13/1.jpg" alt="Mapa de obras escolares de Joinville" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">05</div>
-              <i class="fas fa-hard-hat"></i>
+              <span class="project-number">05</span>
+              <i class="fas fa-hard-hat" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
@@ -160,22 +176,22 @@
               <span class="tag">Python</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project13.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project13.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project11/1.jpg" alt="Painel Dados Abertos Joinville">
+            <img src="assets/images/projects/project11/1.jpg" alt="Painel Dados Abertos Joinville" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">06</div>
-              <i class="fas fa-city"></i>
+              <span class="project-number">06</span>
+              <i class="fas fa-city" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
             <p class="project-card__meta">Secretaria de Educação de Joinville · 2026</p>
-            <h3>Painel de Dados Abertos — Educação Joinville</h3>
+            <h3>Painel de Dados Abertos da Educação de Joinville</h3>
             <p>Plataforma pública com demografia IBGE, indicadores do INEP e mapa por escola.</p>
             <div class="project-card__tags">
               <span class="tag">Python</span>
@@ -184,17 +200,17 @@
               <span class="tag">Leaflet.js</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project11.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project11.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project1/1.jpg" alt="Indicadores de risco">
+            <img src="assets/images/projects/project1/1.jpg" alt="Tela da Plataforma de Indicadores de Risco Educacional de Sergipe" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">07</div>
-              <i class="fas fa-exclamation-triangle"></i>
+              <span class="project-number">07</span>
+              <i class="fas fa-exclamation-triangle" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
@@ -208,17 +224,17 @@
               <span class="tag">SAEB</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project1.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project1.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project2/1.jpg" alt="Painel de imigrantes">
+            <img src="assets/images/projects/project2/1.jpg" alt="Mapa do Painel de Monitoramento de Estudantes Imigrantes de Joinville" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">08</div>
-              <i class="fas fa-globe-americas"></i>
+              <span class="project-number">08</span>
+              <i class="fas fa-globe-americas" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
@@ -232,17 +248,17 @@
               <span class="tag">Chart.js</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project2.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project2.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project14/1.jpg" alt="Gestão do contrato BID">
+            <img src="assets/images/projects/project14/1.jpg" alt="Gestão do contrato BID" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">09</div>
-              <i class="fas fa-handshake"></i>
+              <span class="project-number">09</span>
+              <i class="fas fa-handshake" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
@@ -255,17 +271,17 @@
               <span class="tag">Google Apps Script</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project14.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project14.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project3/1.jpg" alt="Sistema GA/SE">
+            <img src="assets/images/projects/project3/1.jpg" alt="Tela do Sistema de Acompanhamento de Dados GA/SE" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">10</div>
-              <i class="fas fa-tachometer-alt"></i>
+              <span class="project-number">10</span>
+              <i class="fas fa-tachometer-alt" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
@@ -278,17 +294,17 @@
               <span class="tag">Google Apps Script</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project3.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project3.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project4/1.jpg" alt="Avaliações diagnósticas">
+            <img src="assets/images/projects/project4/1.jpg" alt="Tela do Sistema de Gestão de Avaliações Diagnósticas de Sergipe" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">11</div>
-              <i class="fas fa-clipboard-check"></i>
+              <span class="project-number">11</span>
+              <i class="fas fa-clipboard-check" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
@@ -300,17 +316,17 @@
               <span class="tag">Google Apps Script</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project4.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project4.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project6/1.jpg" alt="Risco temporal">
+            <img src="assets/images/projects/project6/1.png" alt="Série temporal de alunos em risco por escola" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">12</div>
-              <i class="fas fa-chart-line"></i>
+              <span class="project-number">12</span>
+              <i class="fas fa-chart-line" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
@@ -322,17 +338,17 @@
               <span class="tag">Chart.js</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project6.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project6.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project7/1.jpg" alt="Priorização SAEB">
+            <img src="assets/images/projects/project7/1.jpg" alt="Tela do Sistema de Priorização de Escolas para o SAEB" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">13</div>
-              <i class="fas fa-sort-amount-down"></i>
+              <span class="project-number">13</span>
+              <i class="fas fa-sort-amount-down" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
@@ -344,62 +360,62 @@
               <span class="tag">Google Apps Script</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project7.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project7.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project9/1.jpg" alt="PEI Joinville">
+            <img src="assets/images/projects/project9/1.jpg" alt="Tela do Sistema de Monitoramento Estratégico da SED Joinville" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">14</div>
-              <i class="fas fa-bullseye"></i>
+              <span class="project-number">14</span>
+              <i class="fas fa-bullseye" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
-            <p class="project-card__meta">Secretaria de Educação de Joinville · 2025–2026</p>
+            <p class="project-card__meta">Secretaria de Educação de Joinville · 2025-2026</p>
             <h3>Sistema de Monitoramento Estratégico SED Joinville</h3>
-            <p>Metas, OKRs e 77 indicadores do PEI 2025–2029.</p>
+            <p>Metas, OKRs e 77 indicadores do PEI 2025-2029.</p>
             <div class="project-card__tags">
               <span class="tag">Google Apps Script</span>
               <span class="tag">Chart.js</span>
               <span class="tag">D3.js</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project9.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project9.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project15/1.png" alt="Força Tarefa Prefeita">
+            <img src="assets/images/projects/project15/1.png" alt="Painel da Força-Tarefa da Educação, visão da Prefeita" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">15</div>
-              <i class="fas fa-gavel"></i>
+              <span class="project-number">15</span>
+              <i class="fas fa-gavel" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
             <p class="project-card__meta">Prefeitura de Joinville · 2026</p>
-            <h3>Força Tarefa da Educação — painel da Prefeita</h3>
+            <h3>Força-Tarefa da Educação: painel da Prefeita</h3>
             <p>Monitoramento de processos licitatórios e aquisições, inclusive itens do programa BID.</p>
             <div class="project-card__tags">
               <span class="tag">Google Apps Script</span>
               <span class="tag">Chart.js</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project15.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project15.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project16/1.png" alt="Auxiliares pedagógicos">
+            <img src="assets/images/projects/project16/1.png" alt="Auxiliares pedagógicos" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">16</div>
-              <i class="fas fa-hands-helping"></i>
+              <span class="project-number">16</span>
+              <i class="fas fa-hands-helping" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
@@ -411,17 +427,17 @@
               <span class="tag">Python</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project16.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project16.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__image">
-            <img src="assets/images/projects/project5/1.jpg" alt="Recomposição">
+            <img src="assets/images/projects/project5/1.jpg" alt="Tela do Painel de Recomposição de Aprendizagens de Joinville" loading="lazy" decoding="async">
             <div class="project-card__image-overlay">
-              <div class="project-number">17</div>
-              <i class="fas fa-book-reader"></i>
+              <span class="project-number">17</span>
+              <i class="fas fa-book-reader" aria-hidden="true"></i>
             </div>
           </div>
           <div class="project-card__body">
@@ -433,7 +449,7 @@
               <span class="tag">Chart.js</span>
             </div>
             <div class="project-card__buttons">
-              <a href="projects/project5.html">Ver Projeto <i class="fas fa-arrow-right"></i></a>
+              <a href="projects/project5.html">Ver Projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
@@ -441,14 +457,16 @@
     </div>
   </section>
 
+  </main>
+
   <!-- Rodapé -->
   <footer class="footer">
     <div class="container">
       <div class="footer__content">
-        <p class="footer__copy">&copy; 2026 Portfólio – Ciência de Dados & Políticas Públicas</p>
+        <p class="footer__copy">&copy; <span class="js-ano">2026</span> Matheus Bianco. Dados e sistemas para a gestão pública.</p>
         <div class="footer__social">
-          <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-          <a href="https://github.com/Matheus-Bianco" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/" target="_blank" rel="noopener" aria-label="LinkedIn de Matheus Bianco"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+          <a href="https://github.com/Matheus-Bianco" target="_blank" rel="noopener" aria-label="GitHub de Matheus Bianco"><i class="fab fa-github" aria-hidden="true"></i></a>
         </div>
       </div>
     </div>

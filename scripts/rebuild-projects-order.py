@@ -1,4 +1,4 @@
-# Reordena cards e números de hero para a vaga PNUD (território, Nordeste, georref).
+# Reordena os cards de projects.html e os números de hero das páginas de projeto.
 from pathlib import Path
 import re
 
@@ -50,7 +50,7 @@ CARDS = [
      "SEED Sergipe / FGV", "Sistema de Gestão de Avaliações Diagnósticas",
      "Logística e resultados das avaliações diagnósticas em cerca de 201 escolas e 10 DREs.",
      ["Python", "Google Apps Script"]),
-    ("project6", "12", "fa-chart-line", "assets/images/projects/project6/1.jpg", "Risco temporal",
+    ("project6", "12", "fa-chart-line", "assets/images/projects/project6/1.png", "Risco temporal",
      "SEED Sergipe / FGV", "Sistema de Monitoramento Temporal de Risco",
      "Série temporal do risco de reprovação na rede estadual de Sergipe.",
      ["Python", "Chart.js"]),
@@ -59,8 +59,8 @@ CARDS = [
      "Classificação multicritério das escolas com maior necessidade de apoio ao SAEB.",
      ["Python", "Google Apps Script"]),
     ("project9", "14", "fa-bullseye", "assets/images/projects/project9/1.jpg", "PEI Joinville",
-     "Secretaria de Educação de Joinville · 2025–2026", "Sistema de Monitoramento Estratégico SED Joinville",
-     "Metas, OKRs e 77 indicadores do PEI 2025–2029.",
+     "Secretaria de Educação de Joinville · 2025-2026", "Sistema de Monitoramento Estratégico SED Joinville",
+     "Metas, OKRs e 77 indicadores do PEI 2025-2029.",
      ["Google Apps Script", "Chart.js", "D3.js"]),
     ("project15", "15", "fa-gavel", "assets/images/projects/project15/1.png", "Força Tarefa Prefeita",
      "Prefeitura de Joinville · 2026", "Força Tarefa da Educação — painel da Prefeita",
