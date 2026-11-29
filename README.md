@@ -1,87 +1,51 @@
-# Data Science & Public Policy Analytics Portfolio
+# Portfólio — Matheus Bianco
 
-Professional portfolio website showcasing data science and analytics projects developed for public education management systems.
+Site do portfólio profissional: dados, sistemas e análises de políticas públicas para secretarias de educação e organismos internacionais.
 
-## Overview
+🔗 **Acesse:** https://matheus-bianco.github.io/portfolio/
 
-This portfolio presents projects built for state and municipal education secretariats in Brazil, including:
+## O que tem no site
 
-- Educational risk indicator platforms
-- Student monitoring dashboards
-- Assessment management systems
-- Data integration pipelines
-- Learning recovery tracking tools
-- School prioritization systems
+- **Início** — apresentação, escopo das soluções em operação (escolas, matrículas, painéis públicos no ar) e projetos em destaque.
+- **Sobre** — atuação atual (UNESCO/SEDUC-RS, BID/SED Joinville, FGV/SEED Sergipe), experiência anterior, formação e perguntas frequentes sobre arquitetura, tratamento de dados de estudantes e uso de IA no setor público.
+- **Competências** — stack e métodos de trabalho.
+- **Projetos** — 17 fichas de projeto (`projects/project1.html` … `project17.html`): painéis públicos, sistemas internos de secretaria e análises.
+- **Contato** — LinkedIn, GitHub e e-mail.
+- **Relatório em PDF** — `portfolio-report.html` é a versão impressa do portfólio, gerada com `npm run generate-pdf`.
 
-## Tech Stack
+## Stack
 
-- HTML5, CSS3 (Flexbox/Grid), JavaScript
-- Google Fonts (Inter, Open Sans)
-- Font Awesome icons
-- No frameworks — pure HTML/CSS/JS for maximum portability
+HTML5, CSS3 (Flexbox/Grid) e JavaScript puro, sem framework, para máxima portabilidade. Fontes Google (Inter, Source Sans 3) e Font Awesome. Dados estruturados `schema.org/Person` e `sitemap.xml` para indexação.
 
-## Deploy on GitHub Pages
+## Estrutura
 
-1. Create a new GitHub repository (e.g., `portfolio`)
-2. Push this project to the repository:
+```text
+./
+├── index.html, about.html, skills.html, projects.html, contact.html, 404.html
+├── projects/                 # Fichas individuais de cada projeto
+├── assets/
+│   ├── css/, js/, images/    # Estilos, scripts e imagens do site
+│   ├── files/                # CV em PDF
+│   └── visualizations/       # Gráficos e mapas incorporados nas fichas
+├── sistema-planejamento-jvl/ # Cópia demonstrativa (Google Apps Script) do Sistema de Monitoramento Estratégico da SED Joinville, sem IDs, chaves ou dados reais
+├── scripts/                  # resize-images.js e generate-pdf-report.js (Node)
+├── portfolio-report.html     # Fonte do relatório em PDF
+├── INSTRUCOES_IMAGENS.md     # Como adicionar fotos e arquivos
+└── sitemap.xml, favicon.svg, .nojekyll
+```
+
+## Scripts
 
 ```bash
-cd portfolio-site
-git init
-git add .
-git commit -m "Initial portfolio site"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/portfolio.git
-git push -u origin main
+npm install
+npm run resize-images   # redimensiona as imagens em assets/images para o padrão do site
+npm run generate-pdf    # gera o relatório em PDF a partir de portfolio-report.html (Puppeteer)
 ```
 
-3. Go to **Settings > Pages** in your GitHub repository
-4. Under **Source**, select `main` branch and `/ (root)` folder
-5. Click **Save** — your site will be live at `https://YOUR_USERNAME.github.io/portfolio/`
+## Publicação
 
-## Adding New Projects
+GitHub Pages servindo a raiz da branch `main`. Qualquer push publica o site.
 
-1. Create a new file in the `projects/` folder (e.g., `project9.html`)
-2. Copy the structure from any existing project page
-3. Update the content: title, context, solution, data sources, technologies, and impact
-4. Add a new card in `projects.html` linking to the new page
-5. Optionally add it to the featured section on `index.html`
+---
 
-## Customization
-
-- **Colors:** Edit CSS variables in `assets/css/styles.css` (`:root` block)
-- **Profile photo:** Replace the placeholder in `about.html` with `<img src="assets/images/profile.jpg">`
-- **Links:** Update LinkedIn, GitHub, and email links across all pages
-- **CV:** Add a PDF to `assets/` and update the download link in `about.html`
-
-## Structure
-
-```
-├── index.html          # Home / landing page
-├── about.html          # Professional profile
-├── skills.html         # Technical competencies
-├── projects.html       # Project gallery
-├── contact.html        # Contact information & form
-├── assets/
-│   ├── css/styles.css  # Main stylesheet
-│   ├── js/script.js    # Navigation & animations
-│   └── images/         # Profile photo, screenshots
-├── projects/
-│   ├── project1.html   # Educational Risk Indicators Platform
-│   ├── project2.html   # Student Migration Monitoring Dashboard
-│   ├── project3.html   # Education Performance Dashboard
-│   ├── project4.html   # School Assessment Management System
-│   ├── project5.html   # Learning Recovery Monitoring Dashboard
-│   ├── project6.html   # Temporal Risk Monitoring System
-│   ├── project7.html   # School Prioritization System for SAEB
-│   ├── project8.html   # Educational Indicators Panel (IDEB & Census)
-│   ├── project9.html   # Strategic Monitoring — Joinville
-│   ├── project10.html  # Educational Indicators Panel — SEDUC-RS / UNESCO
-│   └── project11.html  # Open Data Panel — Joinville Education
-    └── project12.html  # São Luís pharmaceuticals — territorial data (USP/ESALQ)
-└── README.md
-```
-
-## License
-
-This portfolio is for professional use. Project descriptions reflect real work developed for public education institutions.
+© Matheus Ibelli Bianco · [LinkedIn](https://www.linkedin.com/in/matheus-ibelli-bianco-505155220/) · [GitHub](https://github.com/Matheus-Bianco)
